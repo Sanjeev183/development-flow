@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+coverage/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test / cache
+.cache/
+.tmp/
+tmp/
+temp/
+*.tgz
+.nyc_output/
+backend/.mongo-binaries/
+backend/.mongo-data/
+.tools/
+
+# Local MongoDB / tooling (already covered above; keep explicit)
+*.pem
+*.key
+credentials.json
