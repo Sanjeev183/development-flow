@@ -10,7 +10,7 @@ Marketplace: https://marketplace.visualstudio.com/items?itemName=frigga.code0
 ## How this project was opened in VS Code with Code0
 
 1. Installed / enabled the Code0 extension from the marketplace link above.
-2. Opened the `developmentflow` folder in VS Code.
+2. Opened the `DevelopmentFlow` folder in VS Code.
 3. Used Code0 to inspect architecture, authentication, validation/error handling, and test coverage.
 4. Independently verified every finding against real files and test runs before documenting outcomes.
 

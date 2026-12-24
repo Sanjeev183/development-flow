@@ -82,7 +82,7 @@ Important backend pieces:
 ## Folder structure
 
 ```text
-developmentflow/
+DevelopmentFlow/
 ├── backend/
 │   ├── src/
 │   │   ├── config/          # env + MongoDB connection
@@ -203,7 +203,7 @@ Use either:
 Terminal 1 — backend:
 
 ```bash
-cd developmentflow/backend
+cd DevelopmentFlow/backend
 npm run seed    # first time / demo data (development only)
 npm run dev
 ```
@@ -211,7 +211,7 @@ npm run dev
 Terminal 2 — frontend:
 
 ```bash
-cd developmentflow/frontend
+cd DevelopmentFlow/frontend
 npm run dev
 ```
 
@@ -232,7 +232,7 @@ Do not use these credentials in production. Seed refuses to run when `NODE_ENV=p
 Force recreate seed incidents:
 
 ```bash
-cd developmentflow/backend
+cd DevelopmentFlow/backend
 SEED_RESET=true npm run seed
 ```
 
@@ -243,7 +243,7 @@ SEED_RESET=true npm run seed
 ### Backend
 
 ```bash
-cd developmentflow/backend
+cd DevelopmentFlow/backend
 npm test
 ```
 
@@ -252,7 +252,7 @@ npm test
 ### Frontend
 
 ```bash
-cd developmentflow/frontend
+cd DevelopmentFlow/frontend
 npm test
 ```
 
@@ -267,7 +267,7 @@ See [`TEST_REPORT.md`](./TEST_REPORT.md) for suite-level detail and live UI veri
 Frontend production build:
 
 ```bash
-cd developmentflow/frontend
+cd DevelopmentFlow/frontend
 npm run build
 ```
 
