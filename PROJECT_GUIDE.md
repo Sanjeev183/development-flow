@@ -1,12 +1,12 @@
-# DevelopmeFlow Project Guide
+# DevelopmentFlow Project Guide
 
 This guide explains how the implemented application works using the actual files and functions in this repository. Use it to prepare for a technical interview walkthrough.
 
 ---
 
-## 1. What DevelopmeFlow does and why it is useful
+## 1. What DevelopmentFlow does and why it is useful
 
-DevelopmeFlow is an engineering incident workspace. Teams can report outages, assign owners, track severity/status, leave investigation notes, watch SLA deadlines, and capture resolutions.
+DevelopmentFlow is an engineering incident workspace. Teams can report outages, assign owners, track severity/status, leave investigation notes, watch SLA deadlines, and capture resolutions.
 
 It solves the “scattered Slack + spreadsheet” problem by storing everything in MongoDB and exposing it through a React UI and Express APIs.
 
